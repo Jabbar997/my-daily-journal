@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مذكرتي اليومية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 مذكرتي اليومية</h1>
+            <p class="current-date" id="currentDate"></p>
+        </header>
+
+        <main>
+            <!-- منطقة كتابة المذكرة -->
+            <div class="writing-area">
+                <textarea 
+                    id="journalText" 
+                    placeholder="اكتب مذكرتك اليومية هنا..."
+                ></textarea>
+                <div class="buttons">
+                    <button id="saveBtn">💾 حفظ</button>
+                    <button id="clearBtn">🗑️ مسح</button>
+                </div>
+            </div>
+
+            <!-- منطقة عرض المذكرات السابقة -->
+            <div class="entries-section">
+                <h2>المذكرات السابقة</h2>
+                
+                <!-- صندوق البحث -->
+                <div class="search-area">
+                    <input type="text" id="searchInput" placeholder="🔍 ابحث في مذكراتك...">
+                    <button id="exportBtn">📤 تصدير الكل</button>
+                </div>
+                
+                <div id="entriesList" class="entries-list">
+                    <!-- ستظهر المذكرات هنا -->
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
